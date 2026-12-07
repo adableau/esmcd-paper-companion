@@ -1,0 +1,67 @@
+marker_number,topic_id,topic,dimension_id,dimension,comment_count,positive_percent,comment_count_median,positive_percent_median,quadrant
+1,T001,AI教育平台,D1,Artificial Intelligence and Educational Technology,55,62.46,192.5,44.84,lower_count_higher_positive_share
+2,T002,AI辅导机器人,D1,Artificial Intelligence and Educational Technology,15,70.00,192.5,44.84,lower_count_higher_positive_share
+3,T003,人工智能课程,D1,Artificial Intelligence and Educational Technology,23,52.59,192.5,44.84,lower_count_higher_positive_share
+4,T004,在线课程,D1,Artificial Intelligence and Educational Technology,19,42.16,192.5,44.84,lower_count_lower_positive_share
+5,T005,实验操作,D1,Artificial Intelligence and Educational Technology,381,29.87,192.5,44.84,higher_count_lower_positive_share
+6,T006,开放教育,D1,Artificial Intelligence and Educational Technology,138,60.38,192.5,44.84,lower_count_higher_positive_share
+7,T007,学术交流会,D2,Academic Exchange and Activities,24,38.37,192.5,44.84,lower_count_lower_positive_share
+8,T008,学术交流会议,D2,Academic Exchange and Activities,45,62.21,192.5,44.84,lower_count_higher_positive_share
+9,T009,学术伙伴,D2,Academic Exchange and Activities,36,62.83,192.5,44.84,lower_count_higher_positive_share
+10,T010,学术会议,D2,Academic Exchange and Activities,317,45.11,192.5,44.84,higher_count_higher_positive_share
+11,T011,学术发表会,D2,Academic Exchange and Activities,62,44.57,192.5,44.84,lower_count_lower_positive_share
+12,T012,学术圈,D2,Academic Exchange and Activities,333,23.48,192.5,44.84,higher_count_lower_positive_share
+13,T013,学术报告,D2,Academic Exchange and Activities,358,42.98,192.5,44.84,higher_count_lower_positive_share
+14,T014,学术旅行,D2,Academic Exchange and Activities,63,58.47,192.5,44.84,lower_count_higher_positive_share
+15,T015,学术沙龙,D2,Academic Exchange and Activities,278,53.77,192.5,44.84,higher_count_higher_positive_share
+16,T016,学术活动,D2,Academic Exchange and Activities,288,55.87,192.5,44.84,higher_count_higher_positive_share
+17,T017,学术研讨,D2,Academic Exchange and Activities,166,50.81,192.5,44.84,lower_count_higher_positive_share
+18,T018,学术研讨会,D2,Academic Exchange and Activities,222,57.68,192.5,44.84,higher_count_higher_positive_share
+19,T019,学术研讨班,D2,Academic Exchange and Activities,92,59.77,192.5,44.84,lower_count_higher_positive_share
+20,T020,学术研讨论坛,D2,Academic Exchange and Activities,152,61.90,192.5,44.84,lower_count_higher_positive_share
+21,T021,学术竞争,D2,Academic Exchange and Activities,301,38.90,192.5,44.84,higher_count_lower_positive_share
+22,T022,学术竞赛,D2,Academic Exchange and Activities,145,57.38,192.5,44.84,lower_count_higher_positive_share
+23,T023,学术网络,D2,Academic Exchange and Activities,279,35.60,192.5,44.84,higher_count_lower_positive_share
+24,T024,学术讨论,D2,Academic Exchange and Activities,385,37.08,192.5,44.84,higher_count_lower_positive_share
+25,T025,学术讲座,D2,Academic Exchange and Activities,275,52.54,192.5,44.84,higher_count_higher_positive_share
+26,T026,学术论坛,D2,Academic Exchange and Activities,222,51.68,192.5,44.84,higher_count_higher_positive_share
+27,T027,专业研究,D3,Academic Research and Innovation,163,30.76,192.5,44.84,lower_count_lower_positive_share
+28,T028,学术书籍,D3,Academic Research and Innovation,13,50.00,192.5,44.84,lower_count_higher_positive_share
+29,T029,学术创新,D3,Academic Research and Innovation,47,43.20,192.5,44.84,lower_count_lower_positive_share
+30,T030,学术助理,D3,Academic Research and Innovation,37,33.33,192.5,44.84,lower_count_lower_positive_share
+31,T031,学术发展课程,D3,Academic Research and Innovation,21,43.97,192.5,44.84,lower_count_lower_positive_share
+32,T032,学术基金会,D3,Academic Research and Innovation,132,58.42,192.5,44.84,lower_count_higher_positive_share
+33,T033,学术建构,D3,Academic Research and Innovation,234,43.93,192.5,44.84,higher_count_lower_positive_share
+34,T034,学术成果,D3,Academic Research and Innovation,327,45.53,192.5,44.84,higher_count_higher_positive_share
+35,T035,学术期刊,D3,Academic Research and Innovation,146,46.50,192.5,44.84,lower_count_higher_positive_share
+36,T036,学术期刊文章,D3,Academic Research and Innovation,132,40.67,192.5,44.84,lower_count_lower_positive_share
+37,T037,学术深造,D3,Academic Research and Innovation,317,44.54,192.5,44.84,higher_count_lower_positive_share
+38,T038,学术研究,D3,Academic Research and Innovation,335,44.45,192.5,44.84,higher_count_lower_positive_share
+39,T039,学术研究会,D3,Academic Research and Innovation,182,62.01,192.5,44.84,lower_count_higher_positive_share
+40,T040,学术研究基金,D3,Academic Research and Innovation,166,53.87,192.5,44.84,lower_count_higher_positive_share
+41,T041,学术研究所,D3,Academic Research and Innovation,200,52.84,192.5,44.84,higher_count_higher_positive_share
+42,T042,学术研究课程,D3,Academic Research and Innovation,181,51.81,192.5,44.84,lower_count_higher_positive_share
+43,T043,学术研究资助,D3,Academic Research and Innovation,90,52.39,192.5,44.84,lower_count_higher_positive_share
+44,T044,学术著作,D3,Academic Research and Innovation,313,46.46,192.5,44.84,higher_count_higher_positive_share
+45,T045,学术训练,D3,Academic Research and Innovation,334,41.05,192.5,44.84,higher_count_lower_positive_share
+46,T046,学术论文,D3,Academic Research and Innovation,330,32.02,192.5,44.84,higher_count_lower_positive_share
+47,T047,学术论文集,D3,Academic Research and Innovation,225,46.49,192.5,44.84,higher_count_higher_positive_share
+48,T048,学术评价,D3,Academic Research and Innovation,327,43.45,192.5,44.84,higher_count_lower_positive_share
+49,T049,学术评估,D3,Academic Research and Innovation,190,36.12,192.5,44.84,lower_count_lower_positive_share
+50,T050,学术评审,D3,Academic Research and Innovation,238,35.25,192.5,44.84,higher_count_lower_positive_share
+51,T051,学术课程,D3,Academic Research and Innovation,203,39.17,192.5,44.84,higher_count_lower_positive_share
+52,T052,学术资源,D3,Academic Research and Innovation,243,43.40,192.5,44.84,higher_count_lower_positive_share
+53,T053,个性化教学缺乏,D4,Student Support and Development,17,26.61,192.5,44.84,lower_count_lower_positive_share
+54,T054,作业拖延,D4,Student Support and Development,204,22.12,192.5,44.84,higher_count_lower_positive_share
+55,T055,信息过载,D4,Student Support and Development,20,40.21,192.5,44.84,lower_count_lower_positive_share
+56,T056,写作困难,D4,Student Support and Development,91,43.42,192.5,44.84,lower_count_lower_positive_share
+57,T057,学业压力,D4,Student Support and Development,348,36.01,192.5,44.84,higher_count_lower_positive_share
+58,T058,学生健康推广,D4,Student Support and Development,115,71.08,192.5,44.84,lower_count_higher_positive_share
+59,T059,学生孤立,D4,Student Support and Development,359,21.15,192.5,44.84,higher_count_lower_positive_share
+60,T060,学生社团活动,D4,Student Support and Development,195,66.92,192.5,44.84,higher_count_higher_positive_share
+61,T061,学生辅导计划,D4,Student Support and Development,116,45.47,192.5,44.84,lower_count_higher_positive_share
+62,T062,教育信息素养,D4,Student Support and Development,129,72.84,192.5,44.84,lower_count_higher_positive_share
+63,T063,学术标准,D5,Education Management and Policy,317,37.09,192.5,44.84,higher_count_lower_positive_share
+64,T064,教育政策影响,D5,Education Management and Policy,217,34.86,192.5,44.84,higher_count_lower_positive_share
+65,T065,教育目标,D5,Education Management and Policy,292,52.27,192.5,44.84,higher_count_higher_positive_share
+66,T066,教育经费,D5,Education Management and Policy,243,28.44,192.5,44.84,higher_count_lower_positive_share

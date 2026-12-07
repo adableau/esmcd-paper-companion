@@ -1,0 +1,6 @@
+dimension_id,dimension,comment_count,percentage,valid_annotation_count,positive_count,neutral_count,negative_count,positive_percent,neutral_percent,negative_percent
+D1,Artificial Intelligence and Educational Technology,640,5.12,3171,1359,682,1130,42.86,21.51,35.64
+D2,Academic Exchange and Activities,4052,32.42,19415,9021,4830,5564,46.46,24.88,28.66
+D3,Academic Research and Innovation,5135,41.09,27186,12031,6725,8430,44.25,24.74,31.01
+D4,Student Support and Development,1602,12.82,8786,3560,1276,3950,40.52,14.52,44.96
+D5,Education Management and Policy,1069,8.55,6368,2517,1600,2251,39.53,25.13,35.35

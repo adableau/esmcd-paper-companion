@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="905" viewBox="0 0 1120 905" role="img" aria-labelledby="title desc">
+<title id="title">Source-keyword attention and aspect sentiment (release analysis)</title><desc id="desc">Exploratory source-keyword map using median stored-row count and median positive aspect-annotation share from released groups.</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="32.00" y="38.00" font-size="24" text-anchor="start" fill="#243447" >Source-keyword attention and aspect sentiment (release analysis)</text>
+<text x="32.00" y="65.00" font-size="14" text-anchor="start" fill="#536478" >Exploratory source-keyword groups with at least 10 stored rows and valid annotation tuples</text>
+<line x1="95" y1="595.00" x2="1025" y2="595.00" stroke="#E3E8EE"/>
+<text x="82.00" y="600.00" font-size="12" text-anchor="end" fill="#243447" >0%</text>
+<line x1="95" y1="476.25" x2="1025" y2="476.25" stroke="#E3E8EE"/>
+<text x="82.00" y="481.25" font-size="12" text-anchor="end" fill="#243447" >25%</text>
+<line x1="95" y1="357.50" x2="1025" y2="357.50" stroke="#E3E8EE"/>
+<text x="82.00" y="362.50" font-size="12" text-anchor="end" fill="#243447" >50%</text>
+<line x1="95" y1="238.75" x2="1025" y2="238.75" stroke="#E3E8EE"/>
+<text x="82.00" y="243.75" font-size="12" text-anchor="end" fill="#243447" >75%</text>
+<line x1="95" y1="120.00" x2="1025" y2="120.00" stroke="#E3E8EE"/>
+<text x="82.00" y="125.00" font-size="12" text-anchor="end" fill="#243447" >100%</text>
+<text x="95.00" y="618.00" font-size="12" text-anchor="middle" fill="#243447" >0</text>
+<text x="281.00" y="618.00" font-size="12" text-anchor="middle" fill="#243447" >83</text>
+<text x="467.00" y="618.00" font-size="12" text-anchor="middle" fill="#243447" >166</text>
+<text x="653.00" y="618.00" font-size="12" text-anchor="middle" fill="#243447" >249</text>
+<text x="839.00" y="618.00" font-size="12" text-anchor="middle" fill="#243447" >333</text>
+<text x="1025.00" y="618.00" font-size="12" text-anchor="middle" fill="#243447" >416</text>
+<line x1="525.56" y1="120" x2="525.56" y2="595" stroke="#778391" stroke-dasharray="6 5"/>
+<line x1="95" y1="382.00" x2="1025" y2="382.00" stroke="#778391" stroke-dasharray="6 5"/>
+<rect x="95" y="120" width="930" height="475" fill="none" stroke="#6D7A88"/>
+<circle cx="218.02" cy="298.31" r="5" fill="#2978B5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>1: AI教育平台; rows=55; positive=62.46%</title></circle>
+<rect x="228.02" y="277.31" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="230.02" y="290.31" font-size="12" text-anchor="start" fill="#334155" >1</text>
+<circle cx="128.55" cy="262.50" r="5" fill="#2978B5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>2: AI辅导机器人; rows=15; positive=70.00%</title></circle>
+<rect x="138.55" y="241.50" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="140.55" y="254.50" font-size="12" text-anchor="start" fill="#334155" >2</text>
+<circle cx="146.44" cy="345.22" r="5" fill="#2978B5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>3: 人工智能课程; rows=23; positive=52.59%</title></circle>
+<rect x="156.44" y="324.22" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="158.44" y="337.22" font-size="12" text-anchor="start" fill="#334155" >3</text>
+<circle cx="137.50" cy="394.75" r="5" fill="#2978B5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>4: 在线课程; rows=19; positive=42.16%</title></circle>
+<rect x="147.50" y="373.75" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="149.50" y="386.75" font-size="12" text-anchor="start" fill="#334155" >4</text>
+<circle cx="947.16" cy="453.12" r="5" fill="#2978B5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>5: 实验操作; rows=381; positive=29.87%</title></circle>
+<rect x="957.16" y="432.12" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="959.16" y="445.12" font-size="12" text-anchor="start" fill="#334155" >5</text>
+<circle cx="403.66" cy="308.20" r="5" fill="#2978B5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>6: 开放教育; rows=138; positive=60.38%</title></circle>
+<rect x="413.66" y="287.20" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="415.66" y="300.20" font-size="12" text-anchor="start" fill="#334155" >6</text>
+<circle cx="148.68" cy="412.73" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>7: 学术交流会; rows=24; positive=38.37%</title></circle>
+<rect x="158.68" y="391.73" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="160.68" y="404.73" font-size="12" text-anchor="start" fill="#334155" >7</text>
+<circle cx="195.65" cy="299.49" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>8: 学术交流会议; rows=45; positive=62.21%</title></circle>
+<rect x="205.65" y="278.49" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="207.65" y="291.49" font-size="12" text-anchor="start" fill="#334155" >8</text>
+<circle cx="175.52" cy="296.57" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>9: 学术伙伴; rows=36; positive=62.83%</title></circle>
+<rect x="185.52" y="275.57" width="17.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="187.52" y="288.57" font-size="12" text-anchor="start" fill="#334155" >9</text>
+<circle cx="804.02" cy="380.73" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>10: 学术会议; rows=317; positive=45.11%</title></circle>
+<rect x="814.02" y="359.73" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="816.02" y="372.73" font-size="12" text-anchor="start" fill="#334155" >10</text>
+<circle cx="233.67" cy="383.28" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>11: 学术发表会; rows=62; positive=44.57%</title></circle>
+<rect x="243.67" y="362.28" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="245.67" y="375.28" font-size="12" text-anchor="start" fill="#334155" >11</text>
+<circle cx="839.81" cy="483.49" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>12: 学术圈; rows=333; positive=23.48%</title></circle>
+<rect x="849.81" y="462.49" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="851.81" y="475.49" font-size="12" text-anchor="start" fill="#334155" >12</text>
+<circle cx="895.72" cy="390.83" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>13: 学术报告; rows=358; positive=42.98%</title></circle>
+<rect x="905.72" y="369.83" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="907.72" y="382.83" font-size="12" text-anchor="start" fill="#334155" >13</text>
+<circle cx="235.91" cy="317.27" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>14: 学术旅行; rows=63; positive=58.47%</title></circle>
+<rect x="245.91" y="296.27" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="247.91" y="309.27" font-size="12" text-anchor="start" fill="#334155" >14</text>
+<circle cx="716.79" cy="339.59" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>15: 学术沙龙; rows=278; positive=53.77%</title></circle>
+<rect x="726.79" y="318.59" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="728.79" y="331.59" font-size="12" text-anchor="start" fill="#334155" >15</text>
+<circle cx="739.16" cy="329.61" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>16: 学术活动; rows=288; positive=55.87%</title></circle>
+<rect x="749.16" y="308.61" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="751.16" y="321.61" font-size="12" text-anchor="start" fill="#334155" >16</text>
+<circle cx="466.28" cy="353.63" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>17: 学术研讨; rows=166; positive=50.81%</title></circle>
+<rect x="476.28" y="332.63" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="478.28" y="345.63" font-size="12" text-anchor="start" fill="#334155" >17</text>
+<circle cx="591.54" cy="321.04" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>18: 学术研讨会; rows=222; positive=57.68%</title></circle>
+<rect x="601.54" y="300.04" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="603.54" y="313.04" font-size="12" text-anchor="start" fill="#334155" >18</text>
+<circle cx="300.77" cy="311.09" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>19: 学术研讨班; rows=92; positive=59.77%</title></circle>
+<rect x="310.77" y="290.09" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="312.77" y="303.09" font-size="12" text-anchor="start" fill="#334155" >19</text>
+<circle cx="434.97" cy="300.95" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>20: 学术研讨论坛; rows=152; positive=61.90%</title></circle>
+<rect x="444.97" y="279.95" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="446.97" y="292.95" font-size="12" text-anchor="start" fill="#334155" >20</text>
+<circle cx="768.23" cy="410.21" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>21: 学术竞争; rows=301; positive=38.90%</title></circle>
+<rect x="778.23" y="389.21" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="780.23" y="402.21" font-size="12" text-anchor="start" fill="#334155" >21</text>
+<circle cx="419.31" cy="322.44" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>22: 学术竞赛; rows=145; positive=57.38%</title></circle>
+<rect x="429.31" y="324.44" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="431.31" y="337.44" font-size="12" text-anchor="start" fill="#334155" >22</text>
+<circle cx="719.03" cy="425.89" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>23: 学术网络; rows=279; positive=35.60%</title></circle>
+<rect x="729.03" y="404.89" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="731.03" y="417.89" font-size="12" text-anchor="start" fill="#334155" >23</text>
+<circle cx="956.11" cy="418.89" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>24: 学术讨论; rows=385; positive=37.08%</title></circle>
+<rect x="966.11" y="397.89" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="968.11" y="410.89" font-size="12" text-anchor="start" fill="#334155" >24</text>
+<circle cx="710.08" cy="345.42" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>25: 学术讲座; rows=275; positive=52.54%</title></circle>
+<rect x="720.08" y="347.42" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="722.08" y="360.42" font-size="12" text-anchor="start" fill="#334155" >25</text>
+<circle cx="591.54" cy="349.52" r="5" fill="#A057A5" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>26: 学术论坛; rows=222; positive=51.68%</title></circle>
+<rect x="601.54" y="328.52" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="603.54" y="341.52" font-size="12" text-anchor="start" fill="#334155" >26</text>
+<circle cx="459.57" cy="448.90" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>27: 专业研究; rows=163; positive=30.76%</title></circle>
+<rect x="469.57" y="427.90" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="471.57" y="440.90" font-size="12" text-anchor="start" fill="#334155" >27</text>
+<circle cx="124.08" cy="357.50" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>28: 学术书籍; rows=13; positive=50.00%</title></circle>
+<rect x="134.08" y="336.50" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="136.08" y="349.50" font-size="12" text-anchor="start" fill="#334155" >28</text>
+<circle cx="200.12" cy="389.80" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>29: 学术创新; rows=47; positive=43.20%</title></circle>
+<rect x="210.12" y="368.80" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="212.12" y="381.80" font-size="12" text-anchor="start" fill="#334155" >29</text>
+<circle cx="177.76" cy="436.67" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>30: 学术助理; rows=37; positive=33.33%</title></circle>
+<rect x="187.76" y="415.67" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="189.76" y="428.67" font-size="12" text-anchor="start" fill="#334155" >30</text>
+<circle cx="141.97" cy="386.13" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>31: 学术发展课程; rows=21; positive=43.97%</title></circle>
+<line x1="141.97" y1="386.13" x2="121.97" y2="373.13" stroke="#DA8B25" stroke-opacity="0.5"/>
+<rect x="111.97" y="365.13" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="113.97" y="378.13" font-size="12" text-anchor="start" fill="#334155" >31</text>
+<circle cx="390.24" cy="317.49" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>32: 学术基金会; rows=132; positive=58.42%</title></circle>
+<rect x="400.24" y="319.49" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="402.24" y="332.49" font-size="12" text-anchor="start" fill="#334155" >32</text>
+<circle cx="618.38" cy="386.31" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>33: 学术建构; rows=234; positive=43.93%</title></circle>
+<rect x="628.38" y="365.31" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="630.38" y="378.31" font-size="12" text-anchor="start" fill="#334155" >33</text>
+<circle cx="826.39" cy="378.73" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>34: 学术成果; rows=327; positive=45.53%</title></circle>
+<rect x="836.39" y="357.73" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="838.39" y="370.73" font-size="12" text-anchor="start" fill="#334155" >34</text>
+<circle cx="421.55" cy="374.11" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>35: 学术期刊; rows=146; positive=46.50%</title></circle>
+<rect x="431.55" y="353.11" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="433.55" y="366.11" font-size="12" text-anchor="start" fill="#334155" >35</text>
+<circle cx="390.24" cy="401.80" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>36: 学术期刊文章; rows=132; positive=40.67%</title></circle>
+<rect x="400.24" y="380.80" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="402.24" y="393.80" font-size="12" text-anchor="start" fill="#334155" >36</text>
+<circle cx="804.02" cy="383.42" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>37: 学术深造; rows=317; positive=44.54%</title></circle>
+<rect x="814.02" y="385.42" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="816.02" y="398.42" font-size="12" text-anchor="start" fill="#334155" >37</text>
+<circle cx="844.28" cy="383.85" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>38: 学术研究; rows=335; positive=44.45%</title></circle>
+<rect x="854.28" y="385.85" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="856.28" y="398.85" font-size="12" text-anchor="start" fill="#334155" >38</text>
+<circle cx="502.07" cy="300.45" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>39: 学术研究会; rows=182; positive=62.01%</title></circle>
+<rect x="512.07" y="279.45" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="514.07" y="292.45" font-size="12" text-anchor="start" fill="#334155" >39</text>
+<circle cx="466.28" cy="339.10" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>40: 学术研究基金; rows=166; positive=53.87%</title></circle>
+<rect x="456.28" y="314.10" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="458.28" y="327.10" font-size="12" text-anchor="start" fill="#334155" >40</text>
+<circle cx="542.33" cy="344.01" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>41: 学术研究所; rows=200; positive=52.84%</title></circle>
+<rect x="552.33" y="323.01" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="554.33" y="336.01" font-size="12" text-anchor="start" fill="#334155" >41</text>
+<circle cx="499.83" cy="348.88" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>42: 学术研究课程; rows=181; positive=51.81%</title></circle>
+<rect x="509.83" y="327.88" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="511.83" y="340.88" font-size="12" text-anchor="start" fill="#334155" >42</text>
+<circle cx="296.30" cy="346.14" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>43: 学术研究资助; rows=90; positive=52.39%</title></circle>
+<rect x="306.30" y="325.14" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="308.30" y="338.14" font-size="12" text-anchor="start" fill="#334155" >43</text>
+<circle cx="795.07" cy="374.33" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>44: 学术著作; rows=313; positive=46.46%</title></circle>
+<line x1="795.07" y1="374.33" x2="775.07" y2="361.33" stroke="#DA8B25" stroke-opacity="0.5"/>
+<rect x="765.07" y="353.33" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="767.07" y="366.33" font-size="12" text-anchor="start" fill="#334155" >44</text>
+<circle cx="842.04" cy="400.03" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>45: 学术训练; rows=334; positive=41.05%</title></circle>
+<rect x="852.04" y="402.03" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="854.04" y="415.03" font-size="12" text-anchor="start" fill="#334155" >45</text>
+<circle cx="833.10" cy="442.90" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>46: 学术论文; rows=330; positive=32.02%</title></circle>
+<rect x="843.10" y="421.90" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="845.10" y="434.90" font-size="12" text-anchor="start" fill="#334155" >46</text>
+<circle cx="598.25" cy="374.18" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>47: 学术论文集; rows=225; positive=46.49%</title></circle>
+<rect x="608.25" y="353.18" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="610.25" y="366.18" font-size="12" text-anchor="start" fill="#334155" >47</text>
+<circle cx="826.39" cy="388.62" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>48: 学术评价; rows=327; positive=43.45%</title></circle>
+<line x1="826.39" y1="388.62" x2="795.39" y2="375.62" stroke="#DA8B25" stroke-opacity="0.5"/>
+<rect x="785.39" y="367.62" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="787.39" y="380.62" font-size="12" text-anchor="start" fill="#334155" >48</text>
+<circle cx="519.96" cy="423.44" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>49: 学术评估; rows=190; positive=36.12%</title></circle>
+<rect x="529.96" y="402.44" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="531.96" y="415.44" font-size="12" text-anchor="start" fill="#334155" >49</text>
+<circle cx="627.32" cy="427.58" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>50: 学术评审; rows=238; positive=35.25%</title></circle>
+<rect x="637.32" y="406.58" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="639.32" y="419.58" font-size="12" text-anchor="start" fill="#334155" >50</text>
+<circle cx="549.04" cy="408.96" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>51: 学术课程; rows=203; positive=39.17%</title></circle>
+<rect x="559.04" y="387.96" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="561.04" y="400.96" font-size="12" text-anchor="start" fill="#334155" >51</text>
+<circle cx="638.51" cy="388.84" r="5" fill="#DA8B25" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>52: 学术资源; rows=243; positive=43.40%</title></circle>
+<rect x="648.51" y="367.84" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="650.51" y="380.84" font-size="12" text-anchor="start" fill="#334155" >52</text>
+<circle cx="133.02" cy="468.62" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>53: 个性化教学缺乏; rows=17; positive=26.61%</title></circle>
+<rect x="143.02" y="447.62" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="145.02" y="460.62" font-size="12" text-anchor="start" fill="#334155" >53</text>
+<circle cx="551.28" cy="489.92" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>54: 作业拖延; rows=204; positive=22.12%</title></circle>
+<rect x="561.28" y="468.92" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="563.28" y="481.92" font-size="12" text-anchor="start" fill="#334155" >54</text>
+<circle cx="139.73" cy="404.02" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>55: 信息过载; rows=20; positive=40.21%</title></circle>
+<line x1="139.73" y1="404.02" x2="119.73" y2="391.02" stroke="#258B79" stroke-opacity="0.5"/>
+<rect x="109.73" y="383.02" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="111.73" y="396.02" font-size="12" text-anchor="start" fill="#334155" >55</text>
+<circle cx="298.54" cy="388.76" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>56: 写作困难; rows=91; positive=43.42%</title></circle>
+<rect x="308.54" y="367.76" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="310.54" y="380.76" font-size="12" text-anchor="start" fill="#334155" >56</text>
+<circle cx="873.35" cy="423.94" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>57: 学业压力; rows=348; positive=36.01%</title></circle>
+<rect x="883.35" y="402.94" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="885.35" y="415.94" font-size="12" text-anchor="start" fill="#334155" >57</text>
+<circle cx="352.22" cy="257.35" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>58: 学生健康推广; rows=115; positive=71.08%</title></circle>
+<rect x="362.22" y="236.35" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="364.22" y="249.35" font-size="12" text-anchor="start" fill="#334155" >58</text>
+<circle cx="897.96" cy="494.52" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>59: 学生孤立; rows=359; positive=21.15%</title></circle>
+<rect x="907.96" y="473.52" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="909.96" y="486.52" font-size="12" text-anchor="start" fill="#334155" >59</text>
+<circle cx="531.15" cy="277.14" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>60: 学生社团活动; rows=195; positive=66.92%</title></circle>
+<rect x="541.15" y="256.14" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="543.15" y="269.14" font-size="12" text-anchor="start" fill="#334155" >60</text>
+<circle cx="354.45" cy="379.03" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>61: 学生辅导计划; rows=116; positive=45.47%</title></circle>
+<rect x="364.45" y="358.03" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="366.45" y="371.03" font-size="12" text-anchor="start" fill="#334155" >61</text>
+<circle cx="383.53" cy="248.99" r="5" fill="#258B79" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>62: 教育信息素养; rows=129; positive=72.84%</title></circle>
+<rect x="393.53" y="227.99" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="395.53" y="240.99" font-size="12" text-anchor="start" fill="#334155" >62</text>
+<circle cx="804.02" cy="418.82" r="5" fill="#C65357" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>63: 学术标准; rows=317; positive=37.09%</title></circle>
+<rect x="814.02" y="420.82" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="816.02" y="433.82" font-size="12" text-anchor="start" fill="#334155" >63</text>
+<circle cx="580.35" cy="429.43" r="5" fill="#C65357" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>64: 教育政策影响; rows=217; positive=34.86%</title></circle>
+<rect x="590.35" y="408.43" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="592.35" y="421.43" font-size="12" text-anchor="start" fill="#334155" >64</text>
+<circle cx="748.10" cy="346.73" r="5" fill="#C65357" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>65: 教育目标; rows=292; positive=52.27%</title></circle>
+<rect x="758.10" y="325.73" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="760.10" y="338.73" font-size="12" text-anchor="start" fill="#334155" >65</text>
+<circle cx="638.51" cy="459.90" r="5" fill="#C65357" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"><title>66: 教育经费; rows=243; positive=28.44%</title></circle>
+<rect x="648.51" y="438.90" width="20.00" height="16.00" fill="#FFFFFF" fill-opacity="0.85"/>
+<text x="650.51" y="451.90" font-size="12" text-anchor="start" fill="#334155" >66</text>
+<text x="560.00" y="651.00" font-size="15" text-anchor="middle" fill="#243447" >Stored comment rows per source-keyword group</text>
+<text x="0.00" y="0.00" font-size="15" text-anchor="middle" fill="#243447" transform="translate(24 357.5) rotate(-90)">Positive share of valid annotation tuples</text>
+<text x="32.00" y="687.00" font-size="13" text-anchor="start" fill="#243447" >Median lines: 192.5 rows; 44.84% positive. Values equal to a median are assigned to the higher group.</text>
+<text x="32.00" y="710.00" font-size="13" text-anchor="start" fill="#243447" >Numbers identify topics in topic_ipa_legend.csv; point positions use unrounded proportions.</text>
+<circle cx="40" cy="740" r="5" fill="#2978B5"/>
+<text x="54.00" y="744.00" font-size="13" text-anchor="start" fill="#243447" >Artificial Intelligence and Educational Technology</text>
+<circle cx="40" cy="766" r="5" fill="#A057A5"/>
+<text x="54.00" y="770.00" font-size="13" text-anchor="start" fill="#243447" >Academic Exchange and Activities</text>
+<circle cx="40" cy="792" r="5" fill="#DA8B25"/>
+<text x="54.00" y="796.00" font-size="13" text-anchor="start" fill="#243447" >Academic Research and Innovation</text>
+<circle cx="40" cy="818" r="5" fill="#258B79"/>
+<text x="54.00" y="822.00" font-size="13" text-anchor="start" fill="#243447" >Student Support and Development</text>
+<circle cx="40" cy="844" r="5" fill="#C65357"/>
+<text x="54.00" y="848.00" font-size="13" text-anchor="start" fill="#243447" >Education Management and Policy</text>
+<text x="32.00" y="885.00" font-size="13" text-anchor="start" fill="#536478" >Exploratory release visualization; not an exact reconstruction of the paper's IPA figure.</text>
+</g>
+</svg>

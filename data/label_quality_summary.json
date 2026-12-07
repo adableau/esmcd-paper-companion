@@ -1,0 +1,17 @@
+{
+  "scope": "syntactic parsing and recognised polarity values, not independent annotation accuracy validation",
+  "expected_polarities": {
+    "积极": "positive",
+    "中性": "neutral",
+    "消极": "negative"
+  },
+  "total_source_rows": 12498,
+  "counts": {
+    "invalid_annotation_items": 53,
+    "items_with_unrecognised_polarity": 13,
+    "rows_with_unparseable_annotation": 16,
+    "rows_with_valid_polarity": 12449,
+    "rows_without_valid_polarity": 33,
+    "valid_annotation_items": 64926
+  }
+}

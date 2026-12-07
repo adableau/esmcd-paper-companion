@@ -1,0 +1,67 @@
+topic_id,topic,dimension_id,dimension,comment_count,valid_annotation_count,positive_count,neutral_count,negative_count,positive_percent,neutral_percent,negative_percent
+T001,AI教育平台,D1,Artificial Intelligence and Educational Technology,55,317,198,57,62,62.46,17.98,19.56
+T002,AI辅导机器人,D1,Artificial Intelligence and Educational Technology,15,80,56,6,18,70.00,7.50,22.50
+T003,人工智能课程,D1,Artificial Intelligence and Educational Technology,23,116,61,37,18,52.59,31.90,15.52
+T004,在线课程,D1,Artificial Intelligence and Educational Technology,19,102,43,22,37,42.16,21.57,36.27
+T005,实验操作,D1,Artificial Intelligence and Educational Technology,381,1771,529,412,830,29.87,23.26,46.87
+T006,开放教育,D1,Artificial Intelligence and Educational Technology,138,737,445,139,153,60.38,18.86,20.76
+T007,学术交流会,D2,Academic Exchange and Activities,24,86,33,32,21,38.37,37.21,24.42
+T008,学术交流会议,D2,Academic Exchange and Activities,45,217,135,40,42,62.21,18.43,19.35
+T009,学术伙伴,D2,Academic Exchange and Activities,36,191,120,37,34,62.83,19.37,17.80
+T010,学术会议,D2,Academic Exchange and Activities,317,1370,618,326,426,45.11,23.80,31.09
+T011,学术发表会,D2,Academic Exchange and Activities,62,258,115,65,78,44.57,25.19,30.23
+T012,学术圈,D2,Academic Exchange and Activities,333,1444,339,305,800,23.48,21.12,55.40
+T013,学术报告,D2,Academic Exchange and Activities,358,1468,631,411,426,42.98,28.00,29.02
+T014,学术旅行,D2,Academic Exchange and Activities,63,366,214,75,77,58.47,20.49,21.04
+T015,学术沙龙,D2,Academic Exchange and Activities,278,1339,720,363,256,53.77,27.11,19.12
+T016,学术活动,D2,Academic Exchange and Activities,288,1652,923,371,358,55.87,22.46,21.67
+T017,学术研讨,D2,Academic Exchange and Activities,166,675,343,240,92,50.81,35.56,13.63
+T018,学术研讨会,D2,Academic Exchange and Activities,222,964,556,264,144,57.68,27.39,14.94
+T019,学术研讨班,D2,Academic Exchange and Activities,92,435,260,123,52,59.77,28.28,11.95
+T020,学术研讨论坛,D2,Academic Exchange and Activities,152,756,468,206,82,61.90,27.25,10.85
+T021,学术竞争,D2,Academic Exchange and Activities,301,1825,710,396,719,38.90,21.70,39.40
+T022,学术竞赛,D2,Academic Exchange and Activities,145,840,482,140,218,57.38,16.67,25.95
+T023,学术网络,D2,Academic Exchange and Activities,279,1542,549,406,587,35.60,26.33,38.07
+T024,学术讨论,D2,Academic Exchange and Activities,385,1861,690,495,676,37.08,26.60,36.32
+T025,学术讲座,D2,Academic Exchange and Activities,275,1140,599,309,232,52.54,27.11,20.35
+T026,学术论坛,D2,Academic Exchange and Activities,222,952,492,220,240,51.68,23.11,25.21
+T027,专业研究,D3,Academic Research and Innovation,163,673,207,226,240,30.76,33.58,35.66
+T028,学术书籍,D3,Academic Research and Innovation,13,48,24,11,13,50.00,22.92,27.08
+T029,学术创新,D3,Academic Research and Innovation,47,250,108,30,112,43.20,12.00,44.80
+T030,学术助理,D3,Academic Research and Innovation,37,234,78,34,122,33.33,14.53,52.14
+T031,学术发展课程,D3,Academic Research and Innovation,21,141,62,36,43,43.97,25.53,30.50
+T032,学术基金会,D3,Academic Research and Innovation,132,748,437,202,109,58.42,27.01,14.57
+T033,学术建构,D3,Academic Research and Innovation,234,1286,565,418,303,43.93,32.50,23.56
+T034,学术成果,D3,Academic Research and Innovation,327,1667,759,324,584,45.53,19.44,35.03
+T035,学术期刊,D3,Academic Research and Innovation,146,815,379,261,175,46.50,32.02,21.47
+T036,学术期刊文章,D3,Academic Research and Innovation,132,713,290,231,192,40.67,32.40,26.93
+T037,学术深造,D3,Academic Research and Innovation,317,1933,861,392,680,44.54,20.28,35.18
+T038,学术研究,D3,Academic Research and Innovation,335,1451,645,315,491,44.45,21.71,33.84
+T039,学术研究会,D3,Academic Research and Innovation,182,895,555,242,98,62.01,27.04,10.95
+T040,学术研究基金,D3,Academic Research and Innovation,166,852,459,206,187,53.87,24.18,21.95
+T041,学术研究所,D3,Academic Research and Innovation,200,1162,614,330,218,52.84,28.40,18.76
+T042,学术研究课程,D3,Academic Research and Innovation,181,992,514,283,195,51.81,28.53,19.66
+T043,学术研究资助,D3,Academic Research and Innovation,90,439,230,106,103,52.39,24.15,23.46
+T044,学术著作,D3,Academic Research and Innovation,313,1778,826,505,447,46.46,28.40,25.14
+T045,学术训练,D3,Academic Research and Innovation,334,1854,761,406,687,41.05,21.90,37.06
+T046,学术论文,D3,Academic Research and Innovation,330,1396,447,378,571,32.02,27.08,40.90
+T047,学术论文集,D3,Academic Research and Innovation,225,1082,503,347,232,46.49,32.07,21.44
+T048,学术评价,D3,Academic Research and Innovation,327,1717,746,343,628,43.45,19.98,36.58
+T049,学术评估,D3,Academic Research and Innovation,190,1113,402,325,386,36.12,29.20,34.68
+T050,学术评审,D3,Academic Research and Innovation,238,1359,479,271,609,35.25,19.94,44.81
+T051,学术课程,D3,Academic Research and Innovation,203,1080,423,227,430,39.17,21.02,39.81
+T052,学术资源,D3,Academic Research and Innovation,243,1440,625,273,542,43.40,18.96,37.64
+T053,个性化教学缺乏,D4,Student Support and Development,17,109,29,3,77,26.61,2.75,70.64
+T054,作业拖延,D4,Student Support and Development,204,895,198,152,545,22.12,16.98,60.89
+T055,信息过载,D4,Student Support and Development,20,97,39,16,42,40.21,16.49,43.30
+T056,写作困难,D4,Student Support and Development,91,509,221,92,196,43.42,18.07,38.51
+T057,学业压力,D4,Student Support and Development,348,2202,793,264,1145,36.01,11.99,52.00
+T058,学生健康推广,D4,Student Support and Development,115,581,413,54,114,71.08,9.29,19.62
+T059,学生孤立,D4,Student Support and Development,359,2099,444,247,1408,21.15,11.77,67.08
+T060,学生社团活动,D4,Student Support and Development,195,931,623,173,135,66.92,18.58,14.50
+T061,学生辅导计划,D4,Student Support and Development,116,706,321,168,217,45.47,23.80,30.74
+T062,教育信息素养,D4,Student Support and Development,129,626,456,107,63,72.84,17.09,10.06
+T063,学术标准,D5,Education Management and Policy,317,1836,681,523,632,37.09,28.49,34.42
+T064,教育政策影响,D5,Education Management and Policy,217,1400,488,348,564,34.86,24.86,40.29
+T065,教育目标,D5,Education Management and Policy,292,1919,1003,375,541,52.27,19.54,28.19
+T066,教育经费,D5,Education Management and Policy,243,1213,345,354,514,28.44,29.18,42.37

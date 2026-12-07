@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="454" viewBox="0 0 1120 454" role="img" aria-labelledby="title desc">
+<title id="title">Derived release analysis: dimension counts</title><desc id="desc">Dimension shares calculated from the released aggregate counts.</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="32.00" y="38.00" font-size="24" text-anchor="start" fill="#243447" >Derived release analysis: dimension counts</text>
+<text x="32.00" y="65.00" font-size="14" text-anchor="start" fill="#536478" >Stored comment rows; aggregate release total = 12,498</text>
+<text x="32.00" y="131.00" font-size="14" text-anchor="start" fill="#243447" >Artificial Intelligence and</text>
+<text x="32.00" y="151.00" font-size="14" text-anchor="start" fill="#243447" >Educational Technology</text>
+<rect x="365" y="123.00" width="71.04" height="26" fill="#2978B5" rx="3"/>
+<text x="446.04" y="141.00" font-size="13" text-anchor="start" fill="#243447" >640 (5.12%)</text>
+<text x="32.00" y="201.00" font-size="14" text-anchor="start" fill="#243447" >Academic Exchange and Activities</text>
+<rect x="365" y="183.00" width="449.78" height="26" fill="#A057A5" rx="3"/>
+<text x="824.78" y="201.00" font-size="13" text-anchor="start" fill="#243447" >4,052 (32.42%)</text>
+<text x="32.00" y="259.00" font-size="14" text-anchor="start" fill="#243447" >Academic Research and Innovation</text>
+<rect x="365" y="241.00" width="570.00" height="26" fill="#DA8B25" rx="3"/>
+<text x="945.00" y="259.00" font-size="13" text-anchor="start" fill="#243447" >5,135 (41.09%)</text>
+<text x="32.00" y="317.00" font-size="14" text-anchor="start" fill="#243447" >Student Support and Development</text>
+<rect x="365" y="299.00" width="177.83" height="26" fill="#258B79" rx="3"/>
+<text x="552.83" y="317.00" font-size="13" text-anchor="start" fill="#243447" >1,602 (12.82%)</text>
+<text x="32.00" y="375.00" font-size="14" text-anchor="start" fill="#243447" >Education Management and Policy</text>
+<rect x="365" y="357.00" width="118.66" height="26" fill="#C65357" rx="3"/>
+<text x="493.66" y="375.00" font-size="13" text-anchor="start" fill="#243447" >1,069 (8.55%)</text>
+<text x="32.00" y="431.00" font-size="13" text-anchor="start" fill="#536478" >Counts describe retained source rows, not unique users or deduplicated posts.</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "release_scope": "aggregate-only paper companion; no record-level corpus is distributed",
+  "source_record_count": 12498,
+  "source_sha256": "a4c7ef5f3f0ef6e607d13abb1729bc2f4ca5294fb3dc29e2df6f06f7b7afc72d",
+  "coverage_start_month": "2011-08",
+  "coverage_end_month": "2024-04",
+  "dimension_count": 5,
+  "source_topic_groups": 73,
+  "released_topic_groups": 66,
+  "topic_min_comments": 10,
+  "released_topic_record_count": 12463,
+  "small_group_record_count_withheld": 35,
+  "rows_with_unrecognised_source_topic": 0,
+  "sentiment_unit": "valid stored aspect-polarity tuple; one source row may contain multiple tuples",
+  "row_unit": "stored manuscript-scope CSV row; no additional deduplication is performed",
+  "synthetic_dialogues_used": false,
+  "raw_text_used_for_aggregation": false
+}

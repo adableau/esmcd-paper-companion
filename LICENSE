@@ -1,0 +1,17 @@
+Licensing of the ESMCD paper companion
+====================================
+
+The original Python code in scripts/ and tests/ is licensed under the MIT
+License, reproduced in LICENSE-CODE.
+
+The aggregate data in data/, the derived outputs in outputs/, and the original
+documentation are licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The full legal text is https://creativecommons.org/licenses/by/4.0/legalcode
+Please credit this repository and the associated study when reusing them.
+
+These licences cover only the material distributed in this companion. No licence
+to original Weibo posts, user-level records, platform content, or third-party
+software is granted. Those materials are not included in this repository.
+
+The associated article is subject to its own publication terms.

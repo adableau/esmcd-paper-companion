@@ -1,0 +1,23 @@
+{
+  "analysis": "Derived aggregate release analysis; not an exact reconstruction of paper figures",
+  "stored_comment_rows": 12498,
+  "valid_annotation_tuples": 64926,
+  "dimension_count": 5,
+  "released_topic_count": 66,
+  "released_topic_comment_rows": 12463,
+  "ipa_eligible_topic_count": 66,
+  "ipa_minimum_comment_count": 10,
+  "ipa_excluded_below_minimum": 0,
+  "ipa_excluded_zero_annotation_topics_at_minimum": 0,
+  "ipa_comment_count_median": 192.5,
+  "ipa_positive_percent_median": 44.841566230973804,
+  "count_unit": "Retained stored comment rows; not unique users or deduplicated posts",
+  "sentiment_denominator": "Valid aspect-polarity annotation tuples; a row may contain multiple tuples",
+  "zero_annotation_percentages": "Undefined; emitted as blank CSV cells and omitted from IPA",
+  "ipa_tie_rule": "Values equal to a median enter the higher group",
+  "source_files": [
+    "dimension_counts.csv",
+    "dimension_sentiment.csv",
+    "topic_sentiment.csv"
+  ]
+}

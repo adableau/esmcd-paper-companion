@@ -1,0 +1,67 @@
+topic_id,topic,dimension_id,dimension,comment_count,valid_annotation_count,positive_count,neutral_count,negative_count,positive_percent,neutral_percent,negative_percent
+T001,AI教育平台,D1,Artificial Intelligence and Educational Technology,55,317,198,57,62,62.460568,17.981073,19.55836
+T002,AI辅导机器人,D1,Artificial Intelligence and Educational Technology,15,80,56,6,18,70.0,7.5,22.5
+T003,人工智能课程,D1,Artificial Intelligence and Educational Technology,23,116,61,37,18,52.586207,31.896552,15.517241
+T004,在线课程,D1,Artificial Intelligence and Educational Technology,19,102,43,22,37,42.156863,21.568627,36.27451
+T005,实验操作,D1,Artificial Intelligence and Educational Technology,381,1771,529,412,830,29.87013,23.263693,46.866177
+T006,开放教育,D1,Artificial Intelligence and Educational Technology,138,737,445,139,153,60.379919,18.860244,20.759837
+T007,学术交流会,D2,Academic Exchange and Activities,24,86,33,32,21,38.372093,37.209302,24.418605
+T008,学术交流会议,D2,Academic Exchange and Activities,45,217,135,40,42,62.211982,18.43318,19.354839
+T009,学术伙伴,D2,Academic Exchange and Activities,36,191,120,37,34,62.827225,19.371728,17.801047
+T010,学术会议,D2,Academic Exchange and Activities,317,1370,618,326,426,45.109489,23.79562,31.094891
+T011,学术发表会,D2,Academic Exchange and Activities,62,258,115,65,78,44.573643,25.193798,30.232558
+T012,学术圈,D2,Academic Exchange and Activities,333,1444,339,305,800,23.476454,21.121884,55.401662
+T013,学术报告,D2,Academic Exchange and Activities,358,1468,631,411,426,42.983651,27.997275,29.019074
+T014,学术旅行,D2,Academic Exchange and Activities,63,366,214,75,77,58.469945,20.491803,21.038251
+T015,学术沙龙,D2,Academic Exchange and Activities,278,1339,720,363,256,53.771471,27.109783,19.118745
+T016,学术活动,D2,Academic Exchange and Activities,288,1652,923,371,358,55.871671,22.457627,21.670702
+T017,学术研讨,D2,Academic Exchange and Activities,166,675,343,240,92,50.814815,35.555556,13.62963
+T018,学术研讨会,D2,Academic Exchange and Activities,222,964,556,264,144,57.676349,27.385892,14.937759
+T019,学术研讨班,D2,Academic Exchange and Activities,92,435,260,123,52,59.770115,28.275862,11.954023
+T020,学术研讨论坛,D2,Academic Exchange and Activities,152,756,468,206,82,61.904762,27.248677,10.846561
+T021,学术竞争,D2,Academic Exchange and Activities,301,1825,710,396,719,38.90411,21.69863,39.39726
+T022,学术竞赛,D2,Academic Exchange and Activities,145,840,482,140,218,57.380952,16.666667,25.952381
+T023,学术网络,D2,Academic Exchange and Activities,279,1542,549,406,587,35.603113,26.329442,38.067445
+T024,学术讨论,D2,Academic Exchange and Activities,385,1861,690,495,676,37.07684,26.598603,36.324557
+T025,学术讲座,D2,Academic Exchange and Activities,275,1140,599,309,232,52.54386,27.105263,20.350877
+T026,学术论坛,D2,Academic Exchange and Activities,222,952,492,220,240,51.680672,23.109244,25.210084
+T027,专业研究,D3,Academic Research and Innovation,163,673,207,226,240,30.757801,33.580981,35.661218
+T028,学术书籍,D3,Academic Research and Innovation,13,48,24,11,13,50.0,22.916667,27.083333
+T029,学术创新,D3,Academic Research and Innovation,47,250,108,30,112,43.2,12.0,44.8
+T030,学术助理,D3,Academic Research and Innovation,37,234,78,34,122,33.333333,14.529915,52.136752
+T031,学术发展课程,D3,Academic Research and Innovation,21,141,62,36,43,43.971631,25.531915,30.496454
+T032,学术基金会,D3,Academic Research and Innovation,132,748,437,202,109,58.42246,27.005348,14.572193
+T033,学术建构,D3,Academic Research and Innovation,234,1286,565,418,303,43.934681,32.503888,23.561431
+T034,学术成果,D3,Academic Research and Innovation,327,1667,759,324,584,45.530894,19.436113,35.032993
+T035,学术期刊,D3,Academic Research and Innovation,146,815,379,261,175,46.503067,32.02454,21.472393
+T036,学术期刊文章,D3,Academic Research and Innovation,132,713,290,231,192,40.673212,32.398317,26.928471
+T037,学术深造,D3,Academic Research and Innovation,317,1933,861,392,680,44.542162,20.279359,35.178479
+T038,学术研究,D3,Academic Research and Innovation,335,1451,645,315,491,44.452102,21.709166,33.838732
+T039,学术研究会,D3,Academic Research and Innovation,182,895,555,242,98,62.011173,27.039106,10.949721
+T040,学术研究基金,D3,Academic Research and Innovation,166,852,459,206,187,53.873239,24.178404,21.948357
+T041,学术研究所,D3,Academic Research and Innovation,200,1162,614,330,218,52.839931,28.399312,18.760757
+T042,学术研究课程,D3,Academic Research and Innovation,181,992,514,283,195,51.814516,28.528226,19.657258
+T043,学术研究资助,D3,Academic Research and Innovation,90,439,230,106,103,52.3918,24.145786,23.462415
+T044,学术著作,D3,Academic Research and Innovation,313,1778,826,505,447,46.456693,28.4027,25.140607
+T045,学术训练,D3,Academic Research and Innovation,334,1854,761,406,687,41.046386,21.898598,37.055016
+T046,学术论文,D3,Academic Research and Innovation,330,1396,447,378,571,32.020057,27.077364,40.902579
+T047,学术论文集,D3,Academic Research and Innovation,225,1082,503,347,232,46.487985,32.07024,21.441774
+T048,学术评价,D3,Academic Research and Innovation,327,1717,746,343,628,43.447874,19.976704,36.575422
+T049,学术评估,D3,Academic Research and Innovation,190,1113,402,325,386,36.118598,29.200359,34.681042
+T050,学术评审,D3,Academic Research and Innovation,238,1359,479,271,609,35.246505,19.941133,44.812362
+T051,学术课程,D3,Academic Research and Innovation,203,1080,423,227,430,39.166667,21.018519,39.814815
+T052,学术资源,D3,Academic Research and Innovation,243,1440,625,273,542,43.402778,18.958333,37.638889
+T053,个性化教学缺乏,D4,Student Support and Development,17,109,29,3,77,26.605505,2.752294,70.642202
+T054,作业拖延,D4,Student Support and Development,204,895,198,152,545,22.122905,16.98324,60.893855
+T055,信息过载,D4,Student Support and Development,20,97,39,16,42,40.206186,16.494845,43.298969
+T056,写作困难,D4,Student Support and Development,91,509,221,92,196,43.418468,18.074656,38.506876
+T057,学业压力,D4,Student Support and Development,348,2202,793,264,1145,36.012716,11.989101,51.998183
+T058,学生健康推广,D4,Student Support and Development,115,581,413,54,114,71.084337,9.29432,19.621343
+T059,学生孤立,D4,Student Support and Development,359,2099,444,247,1408,21.15293,11.767508,67.079562
+T060,学生社团活动,D4,Student Support and Development,195,931,623,173,135,66.917293,18.58217,14.500537
+T061,学生辅导计划,D4,Student Support and Development,116,706,321,168,217,45.467422,23.796034,30.736544
+T062,教育信息素养,D4,Student Support and Development,129,626,456,107,63,72.84345,17.092652,10.063898
+T063,学术标准,D5,Education Management and Policy,317,1836,681,523,632,37.091503,28.485839,34.422658
+T064,教育政策影响,D5,Education Management and Policy,217,1400,488,348,564,34.857143,24.857143,40.285714
+T065,教育目标,D5,Education Management and Policy,292,1919,1003,375,541,52.266806,19.541428,28.191767
+T066,教育经费,D5,Education Management and Policy,243,1213,345,354,514,28.44188,29.183842,42.374279

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this version of the aggregate-data companion and the associated study."
+type: dataset
+title: "ESMCD: Aggregate Data and Analysis Companion"
+authors:
+  - family-names: Bai
+    given-names: Qingchun
+  - family-names: Wei
+    given-names: Kai
+  - family-names: Yang
+    given-names: Hao
+  - family-names: Fu
+    given-names: Ruiyun
+version: 1.0.0
+date-released: 2026-12-07
+url: "https://github.com/adableau/esmcd-paper-companion"
+repository-code: "https://github.com/adableau/esmcd-paper-companion"
+license: CC-BY-4.0
+abstract: >-
+  Aggregate data and original analysis scripts accompanying Exploring Lifelong
+  Learning Support Needs in China: A Data-Driven Analysis of Weibo Discourse.
+  This release contains no individual Weibo texts, user identifiers, or generated
+  dialogues. Scripts are separately licensed under MIT.
+keywords:
+  - lifelong learning
+  - Weibo discourse
+  - aspect-based sentiment analysis
+  - aggregate data

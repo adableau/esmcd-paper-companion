@@ -1,0 +1,67 @@
+marker_number,topic_id,topic,dimension_id,dimension
+1,T001,AI教育平台,D1,Artificial Intelligence and Educational Technology
+2,T002,AI辅导机器人,D1,Artificial Intelligence and Educational Technology
+3,T003,人工智能课程,D1,Artificial Intelligence and Educational Technology
+4,T004,在线课程,D1,Artificial Intelligence and Educational Technology
+5,T005,实验操作,D1,Artificial Intelligence and Educational Technology
+6,T006,开放教育,D1,Artificial Intelligence and Educational Technology
+7,T007,学术交流会,D2,Academic Exchange and Activities
+8,T008,学术交流会议,D2,Academic Exchange and Activities
+9,T009,学术伙伴,D2,Academic Exchange and Activities
+10,T010,学术会议,D2,Academic Exchange and Activities
+11,T011,学术发表会,D2,Academic Exchange and Activities
+12,T012,学术圈,D2,Academic Exchange and Activities
+13,T013,学术报告,D2,Academic Exchange and Activities
+14,T014,学术旅行,D2,Academic Exchange and Activities
+15,T015,学术沙龙,D2,Academic Exchange and Activities
+16,T016,学术活动,D2,Academic Exchange and Activities
+17,T017,学术研讨,D2,Academic Exchange and Activities
+18,T018,学术研讨会,D2,Academic Exchange and Activities
+19,T019,学术研讨班,D2,Academic Exchange and Activities
+20,T020,学术研讨论坛,D2,Academic Exchange and Activities
+21,T021,学术竞争,D2,Academic Exchange and Activities
+22,T022,学术竞赛,D2,Academic Exchange and Activities
+23,T023,学术网络,D2,Academic Exchange and Activities
+24,T024,学术讨论,D2,Academic Exchange and Activities
+25,T025,学术讲座,D2,Academic Exchange and Activities
+26,T026,学术论坛,D2,Academic Exchange and Activities
+27,T027,专业研究,D3,Academic Research and Innovation
+28,T028,学术书籍,D3,Academic Research and Innovation
+29,T029,学术创新,D3,Academic Research and Innovation
+30,T030,学术助理,D3,Academic Research and Innovation
+31,T031,学术发展课程,D3,Academic Research and Innovation
+32,T032,学术基金会,D3,Academic Research and Innovation
+33,T033,学术建构,D3,Academic Research and Innovation
+34,T034,学术成果,D3,Academic Research and Innovation
+35,T035,学术期刊,D3,Academic Research and Innovation
+36,T036,学术期刊文章,D3,Academic Research and Innovation
+37,T037,学术深造,D3,Academic Research and Innovation
+38,T038,学术研究,D3,Academic Research and Innovation
+39,T039,学术研究会,D3,Academic Research and Innovation
+40,T040,学术研究基金,D3,Academic Research and Innovation
+41,T041,学术研究所,D3,Academic Research and Innovation
+42,T042,学术研究课程,D3,Academic Research and Innovation
+43,T043,学术研究资助,D3,Academic Research and Innovation
+44,T044,学术著作,D3,Academic Research and Innovation
+45,T045,学术训练,D3,Academic Research and Innovation
+46,T046,学术论文,D3,Academic Research and Innovation
+47,T047,学术论文集,D3,Academic Research and Innovation
+48,T048,学术评价,D3,Academic Research and Innovation
+49,T049,学术评估,D3,Academic Research and Innovation
+50,T050,学术评审,D3,Academic Research and Innovation
+51,T051,学术课程,D3,Academic Research and Innovation
+52,T052,学术资源,D3,Academic Research and Innovation
+53,T053,个性化教学缺乏,D4,Student Support and Development
+54,T054,作业拖延,D4,Student Support and Development
+55,T055,信息过载,D4,Student Support and Development
+56,T056,写作困难,D4,Student Support and Development
+57,T057,学业压力,D4,Student Support and Development
+58,T058,学生健康推广,D4,Student Support and Development
+59,T059,学生孤立,D4,Student Support and Development
+60,T060,学生社团活动,D4,Student Support and Development
+61,T061,学生辅导计划,D4,Student Support and Development
+62,T062,教育信息素养,D4,Student Support and Development
+63,T063,学术标准,D5,Education Management and Policy
+64,T064,教育政策影响,D5,Education Management and Policy
+65,T065,教育目标,D5,Education Management and Policy
+66,T066,教育经费,D5,Education Management and Policy
